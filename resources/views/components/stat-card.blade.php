@@ -1,0 +1,11 @@
+@props(['label', 'value', 'icon', 'tone' => 'primary'])
+
+<div class="col-6 col-lg">
+    <div class="stat-card stat-{{ $tone }}">
+        <div class="stat-icon"><i class="bi {{ $icon }}"></i></div>
+        <div>
+            <div class="stat-value">{{ $value }}</div>
+            <div class="stat-label">{{ $label }}</div>
+        </div>
+    </div>
+</div>
